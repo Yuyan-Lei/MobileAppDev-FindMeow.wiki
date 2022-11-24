@@ -21,13 +21,6 @@ FindMeow is an app designed for pet lovers to select and buy your favorite cats 
  All pet sellers in our app are certified! Don’t worry about choosing a credible seller.
  
 
-
-## UI Design
-Designed with Figma.
-
-See high-fidelity prototype at https://www.figma.com/file/05dpdLKL5MVPJbbfeNqn0m/Find-Meow?node-id=0%3A1.
-    
-
 ## Goals
 In short, the application helps cat purchasers find and buy their favorite cats more easily and conveniently, and it helps cattery owners sell cats faster.
 
